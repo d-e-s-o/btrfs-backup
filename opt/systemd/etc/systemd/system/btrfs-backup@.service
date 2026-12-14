@@ -1,0 +1,8 @@
+[Unit]
+Description=Perform backup of btrfs subvolumes (/etc/conf.d/%i)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/btrfs-backup/btrfs-backup.sh "/etc/conf.d/%i"
+StandardOutput=journal
+StandardError=journal

@@ -247,6 +247,14 @@ installed and its `btrfs` binary to be discoverable via the `PATH`
 environment variable.
 
 
+### Systemd Integration
+On a systemd managed system, the service manager can be used for driving
+backups, e.g., running them periodically or allowing for one command
+triggering. The [`opt/systemd/`](opt/systemd/) directory contains an
+example setup for that, documented in its
+[README](opt/systemd/README.md).
+
+
 Status
 ------
 

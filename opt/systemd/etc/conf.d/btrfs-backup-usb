@@ -1,0 +1,13 @@
+# The source repository, i.e., the directory where snapshots are stored.
+BTRFS_BACKUP_SRCREPO="/mnt/snapshots"
+# The destination repository.
+BTRFS_BACKUP_DSTREPO="/mnt/usb"
+# A list of subvolumes to backup.
+BTRFS_BACKUP_SUBVOLS=(
+  /home
+  /srv
+)
+# Optional retention period.
+BTRFS_BACKUP_KEEP_FOR="1m"
+# Optional "tag" to use.
+BTRFS_BACKUP_TAG="usb"

@@ -1,3 +1,8 @@
+Unreleased
+----------
+- Added `systemd` support infrastructure
+
+
 0.2.7
 -----
 - Improved error message for certain backup failures
