@@ -1,5 +1,5 @@
-Unreleased
-----------
+0.2.8
+-----
 - Added `systemd` support infrastructure
 
 
